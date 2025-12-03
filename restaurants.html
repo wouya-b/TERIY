@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants -TERIYA</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>TERIYA</h1>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="hotels.html">Hôtels 🏨</a></li>
+                <li><a href="restaurants.html" class="active">Restaurants 🍽</a></li>
+                <li><a href="vols.html">Vols ✈</a></li>
+            </ul>
+        </nav>
+
+        <div class="country-selector">
+            <label for="country">Pays:</label>
+            <select id="country" name="country">
+                <option value="SN" selected>Sénégal (FCFA)</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="content restaurants-page">
+        <section class="restaurant-search-bar">
+            <h2>Trouver les meilleurs restaurants</h2>
+            <form class="search-form">
+                <input type="text" placeholder="Ville, Type de cuisine ou Nom du restaurant" required>
+                <select title="Type de cuisine">
+                    <option value="">Tous les types</option>
+                    <option value="senegalaise">Sénégalaise 🇸🇳</option>
+                    <option value="francaise">Française</option>
+                    <option value="italienne">Italienne</option>
+                    </select>
+                <input type="number" min="1" placeholder="Nb. de Personnes">
+                <button type="submit" class="search-button">Rechercher</button>
+            </form>
+        </section>
+        
+        <section class="restaurant-results">
+            <h3>Restaurants Disponibles (Résultats fictifs)</h3>
+            
+            <div class="restaurant-card">
+                <div class="restaurant-image">
+                    </div>
+                <div class="restaurant-info">
+                    <h4>Chez Maman Aïda</h4>
+                    <p class="restaurant-location">Dakar - Les Almadies</p>
+                    <p class="restaurant-description">Cuisine traditionnelle sénégalaise : Thiéboudienne, Yassa et Mafé. Ambiance chaleureuse.</p>
+                    <p class="restaurant-category">Cuisine Sénégalaise</p>
+                    <div class="restaurant-price-range">
+                        <span class="price-range">Prix moyens : 5 000 FCFA</span> / personne
+                    </div>
+                    <button class="booking-button">Réserver une Table</button>
+                </div>
+            </div>
+
+            <div class="restaurant-card">
+                <div class="restaurant-image">
+                    </div>
+                <div class="restaurant-info">
+                    <h4>Le Goût du Monde</h4>
+                    <p class="restaurant-location">Saly - Mbour</p>
+                    <p class="restaurant-description">Restaurant fusion internationale avec vue sur mer. Parfait pour les occasions spéciales.</p>
+                    <p class="restaurant-category">Cuisine Internationale / Française</p>
+                    <div class="restaurant-price-range">
+                        <span class="price-range">Prix moyens : 12 000 FCFA</span> / personne
+                    </div>
+                    <button class="booking-button">Réserver une Table</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 TERIYA | Commission sur chaque vente.</p>
+    </footer>
+     <script src="main.js"></script>
+
+</body>
+</html>

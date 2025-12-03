@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vols - TERIYA</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>TERIYA</h1>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="hotels.html">Hôtels 🏨</a></li>
+                <li><a href="restaurants.html">Restaurants 🍽</a></li>
+                <li><a href="vols.html" class="active">Vols ✈</a></li>
+            </ul>
+        </nav>
+
+        <div class="country-selector">
+            <label for="country">Pays:</label>
+            <select id="country" name="country">
+                <option value="SN" selected>Sénégal (FCFA)</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="content vols-page">
+        <section class="flight-search-bar">
+            <h2>Réserver un Vol</h2>
+            <form class="search-form">
+                <div class="flight-type-selector">
+                    <input type="radio" id="round-trip" name="flight-type" value="round-trip" checked>
+                    <label for="round-trip">Aller-Retour</label>
+                    <input type="radio" id="one-way" name="flight-type" value="one-way">
+                    <label for="one-way">Aller Simple</label>
+                </div>
+
+                <div class="flight-inputs">
+                    <input type="text" placeholder="Départ (ex: Dakar DSS)" required>
+                    <input type="text" placeholder="Arrivée (ex: Paris CDG)" required>
+                    <input type="date" title="Date de départ" required>
+                    <input type="date" title="Date de retour" id="return-date">
+                    <select title="Nombre de passagers">
+                        <option value="1">1 Passager</option>
+                        <option value="2">2 Passagers</option>
+                        </select>
+                </div>
+                
+                <button type="submit" class="search-button">Rechercher des Vols</button>
+            </form>
+        </section>
+        
+        <section class="flight-results">
+            <h3>Vols Disponibles (Résultats fictifs)</h3>
+            
+            <div class="flight-card">
+                <div class="flight-summary">
+                    <p class="flight-route">Dakar (DSS) → Paris (CDG)</p>
+                    <p class="flight-time">09:30 - 18:00</p>
+                    <p class="flight-duration">Durée: 5h 30m (Direct)</p>
+                </div>
+                <div class="flight-details">
+                    <p class="airline">Air Sénégal</p>
+                    <p class="flight-class">Économie</p>
+                    <div class="flight-price">
+                        <span class="price-amount">250 000</span>
+                        <span class="price-currency">FCFA</span>
+                    </div>
+                    <button class="booking-button">Sélectionner</button>
+                </div>
+            </div>
+
+            <div class="flight-card">
+                <div class="flight-summary">
+                    <p class="flight-route">Dakar (DSS) → Abidjan (ABJ)</p>
+                    <p class="flight-time">14:00 - 15:45</p>
+                    <p class="flight-duration">Durée: 1h 45m (Direct)</p>
+                </div>
+                <div class="flight-details">
+                    <p class="airline">Air Côte d'Ivoire</p>
+                    <p class="flight-class">Affaires</p>
+                    <div class="flight-price">
+                        <span class="price-amount">180 000</span>
+                        <span class="price-currency">FCFA</span>
+                    </div>
+                    <button class="booking-button">Sélectionner</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 TERIYA | Commission sur chaque vente.</p>
+    </footer>
+
+    <script>
+        const returnDateInput = document.getElementById('return-date');
+        const oneWayRadio = document.getElementById('one-way');
+
+        oneWayRadio.addEventListener('change', function() {
+            if (this.checked) {
+                returnDateInput.disabled = true;
+                returnDateInput.removeAttribute('required');
+            }
+        });
+        document.getElementById('round-trip').addEventListener('change', function() {
+            if (this.checked) {
+                returnDateInput.disabled = false;
+                returnDateInput.setAttribute('required', 'required');
+            }
+        });
+        // On désactive par défaut si le type est géré par JS
+        // Si Aller-Retour est sélectionné par défaut, on laisse activé.
+    </script>
+    <script src="main.js"></script>
+
+</body>
+</html>

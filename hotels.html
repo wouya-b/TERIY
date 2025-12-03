@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôtels - TERIYA</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>TERIYA</h1>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="hotels.html" class="active">Hôtels 🏨</a></li>
+                <li><a href="restaurants.html">Restaurants 🍽</a></li>
+                <li><a href="vols.html">Vols ✈</a></li>
+            </ul>
+        </nav>
+
+        <div class="country-selector">
+            <label for="country">Pays:</label>
+            <select id="country" name="country">
+                <option value="SN" selected>Sénégal (FCFA)</option>
+                </select>
+        </div>
+    </header>
+
+    <main class="content hotels-page">
+        <section class="hotel-search-bar">
+            <h2>Trouver votre hôtel au Sénégal</h2>
+            <form class="search-form">
+                <input type="text" placeholder="Ville, Région ou Nom d'hôtel" required>
+                <input type="date" title="Date d'arrivée" required>
+                <input type="date" title="Date de départ" required>
+                <input type="number" min="1" placeholder="Nb. de Chambres" required>
+                <button type="submit" class="search-button">Rechercher</button>
+            </form>
+        </section>
+        
+        <section class="hotel-results">
+            <h3>Hôtels Disponibles (Résultats fictifs)</h3>
+            
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    </div>
+                <div class="hotel-info">
+                    <h4>Hôtel Teranga Luxe</h4>
+                    <p class="hotel-location">Dakar, Sénégal</p>
+                    <p class="hotel-description">Magnifique hôtel 5 étoiles en bord de mer. Piscine et restaurant gastronomique.</p>
+                    <p class="hotel-stars">⭐⭐⭐⭐⭐</p>
+                    <div class="hotel-price">
+                        <span class="price-amount">85 000</span>
+                        <span class="price-currency">FCFA</span> / nuit
+                    </div>
+                    <button class="booking-button">Voir Détails</button>
+                </div>
+            </div>
+
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    </div>
+                <div class="hotel-info">
+                    <h4>Résidence Saint-Louis</h4>
+                    <p class="hotel-location">Saint-Louis, Sénégal</p>
+                    <p class="hotel-description">Charme historique et emplacement central. Idéal pour explorer la ville.</p>
+                    <p class="hotel-stars">⭐⭐⭐</p>
+                    <div class="hotel-price">
+                        <span class="price-amount">25 000</span>
+                        <span class="price-currency">FCFA</span> / nuit
+                    </div>
+                    <button class="booking-button">Voir Détails</button>
+                </div>
+            </div>
+
+            </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 TERIYA | Commission sur chaque vente.</p>
+    </footer>
+     <script src="main.js"></script>
+
+</body>
+</html>
